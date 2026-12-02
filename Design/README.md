@@ -3,7 +3,7 @@
 **Integrantes:**
 * Mariana Isabella Pirachicán Mahecha
 * Angel Steeven Gachancipá García
-* Alejandro
+* Alejandro Christopulos Cespedes
 
 **Institución:** Universidad Nacional de Colombia  
 **Facultad:** Ingeniería — Taller de Ingeniería Electrónica  
